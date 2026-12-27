@@ -40,7 +40,7 @@ nav .links{display:flex;gap:18px;font-size:14.5px}nav .links a{text-decoration:n
 @media(max-width:900px){nav .wrap{flex-wrap:wrap;padding-block:8px}nav b{width:100%;padding-top:6px}}
 </style>
 <nav><div class="wrap"><b><a href="#top" style="text-decoration:none">S. M. Gorthi</a></b><div class="links scroll">
-<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#leadership">Leadership</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#leadership">Leadership</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{background:var(--deep);color:#fff;padding:60px 0 0;overflow:hidden}
@@ -139,7 +139,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 .glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:22px 0 10px}
 .glance div{background:var(--card);padding:14px 16px;font-size:15px}.glance small{display:block;color:var(--soft);font-size:13px;margin-bottom:3px}
 .glance a{color:var(--pink);font-weight:600}
-.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;color:var(--pink);margin-bottom:14px}
+.back{display:flex;width:max-content;align-items:center;min-height:44px;font-weight:600;text-decoration:none;color:var(--pink);margin-bottom:14px}
 .view{padding:36px 0 72px}
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:40px;padding-top:20px}
 .pn a{text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:12px 16px;max-width:48%;min-height:44px}.pn a small{display:block;color:var(--soft);font-size:13px}
@@ -162,13 +162,15 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <h2>Projects</h2>
 <p class="muted">Pick a project to read the full story: the question, what I did, what I found and its limits.</p>
 <div class="chips" role="group" aria-label="Filter projects">
-<button class="chip on" data-f="all">All</button><button class="chip" data-f="ml">Data and machine learning</button><button class="chip" data-f="energy">Energy systems</button><button class="chip" data-f="econ">Economics and markets</button><button class="chip" data-f="product">Product</button><button class="chip" data-f="eng">Engineering</button>
+<button class="chip on" data-f="all">All</button><button class="chip" data-f="ml">Data and machine learning</button><button class="chip" data-f="energy">Energy systems</button><button class="chip" data-f="econ">Economics and markets</button><button class="chip" data-f="product">Product</button><button class="chip" data-f="space">Space</button><button class="chip" data-f="eng">Engineering</button>
 </div>
 <div class="pgrid">
 <a class="pc" href="#solarsathi" data-cat="ml product"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="60" cy="40" r="16" fill="#ff5c8a"/><path d="M14 92 L56 66 L76 78 L34 104Z" fill="#8fd3ff"/><path d="M66 98 L108 72 L128 84 L86 110Z" fill="#8fd3ff" opacity=".7"/></svg><span>Product and applied research</span></div>
 <div class="pb"><h3>SolarSathi: helping families decide on rooftop solar</h3><p class="q2">Why don't subsidised village households adopt solar, and can a model give them an answer they trust?</p><div class="big">₹308 → ₹16<small>monthly bill error after testing on real solar bills</small></div><span class="go">Read the project →</span></div></a>
 <a class="pc" href="#forecasting" data-cat="ml"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><polyline points="10,90 35,70 55,78 80,45 105,52 130,25" fill="none" stroke="#8fd3ff" stroke-width="4"/><polyline points="10,95 35,78 55,72 80,55 105,45 130,32" fill="none" stroke="#ff5c8a" stroke-width="3" stroke-dasharray="6 5"/></svg><span>Machine learning</span></div>
 <div class="pb"><h3>Forecasting tomorrow's electricity load</h3><p class="q2">Can a model forecast tomorrow's campus load well enough to schedule a battery?</p><div class="big">−9%<small>forecast error versus the best operator rule</small></div><span class="go">Read the project →</span></div></a>
+<a class="pc" href="#alice" data-cat="ml"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><g fill="none" stroke-width="4"><rect x="30" y="30" width="26" height="26" stroke="#8fd3ff"/><rect x="62" y="24" width="26" height="26" stroke="#ff5c8a" transform="rotate(12 75 37)"/><rect x="34" y="64" width="26" height="26" stroke="#8fd3ff" transform="rotate(-10 47 77)"/><rect x="68" y="62" width="26" height="26" stroke="#8fd3ff"/></g><circle cx="112" cy="36" r="6" fill="#ff5c8a"/></svg><span>Applied AI</span></div>
+<div class="pb"><h3>Alice: a fully local engineering AI assistant</h3><p class="q2">Can a private assistant run entirely on a laptop and still handle real engineering work?</p><div class="big">In progress<small>design and build under way</small></div><span class="go">Read the project →</span></div></a>
 <a class="pc" href="#grid" data-cat="energy"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M20 100 V30 M70 100 V30 M120 100 V30 M10 40 H130 M10 55 H130" stroke="#8fd3ff" stroke-width="4" fill="none"/><circle cx="120" cy="30" r="8" fill="#ff5c8a"/></svg><span>Power systems simulation</span></div>
 <div class="pb"><h3>Distribution grid with rooftop solar and batteries</h3><p class="q2">Would batteries help or hurt a local grid with lots of rooftop solar?</p><div class="big">6 h<small>of low voltage caused by a fixed charging timer, removed by smarter charging</small></div><span class="go">Read the project →</span></div></a>
 <a class="pc" href="#thesis" data-cat="energy econ"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="50" cy="60" r="24" fill="none" stroke="#8fd3ff" stroke-width="5"/><circle cx="95" cy="60" r="24" fill="none" stroke="#ff5c8a" stroke-width="5"/></svg><span>MSc dissertation</span></div>
@@ -179,8 +181,16 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <div class="pb"><h3>Iron ore seaborne cost curve</h3><p class="q2">Who stays profitable when iron ore prices fall?</p><div class="big">1,000 Mt<small>of supply mapped mine by mine from 4 producers</small></div><span class="go">Read the project →</span></div></a>
 <a class="pc" href="#coursework" data-cat="econ"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M30 100 C30 50 70 25 120 25 C120 75 85 100 30 100Z" fill="#8fd3ff"/><path d="M30 100 L100 40" stroke="#0a2540" stroke-width="3"/></svg><span>MSc coursework</span></div>
 <div class="pb"><h3>Emissions, vertical farming and geothermal studies</h3><p class="q2">Three Glasgow projects: an experiment, a business case and a failure analysis.</p><div class="big">−55%<small>daily emissions in a 28-day regression study</small></div><span class="go">Read the project →</span></div></a>
-<a class="pc" href="#earlier" data-cat="eng"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="25" y="55" width="90" height="22" rx="8" fill="#8fd3ff"/><circle cx="40" cy="85" r="13" fill="#ff5c8a"/><circle cx="100" cy="85" r="13" fill="#ff5c8a"/><path d="M60 55 L75 35" stroke="#8fd3ff" stroke-width="5"/></svg><span>Undergraduate projects</span></div>
-<div class="pb"><h3>Go-kart steering and a space telescope concept</h3><p class="q2">Engineering design work from GITAM.</p><div class="big">2nd<small>runner-up, Indian Karting Race</small></div><span class="go">Read the project →</span></div></a>
+<a class="pc" href="#cnc" data-cat="ml eng"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="20" y="78" width="100" height="16" fill="#8fd3ff"/><rect x="60" y="20" width="16" height="44" fill="#8fd3ff"/><path d="M68 64 L68 76" stroke="#ff5c8a" stroke-width="5"/><polyline points="20,40 32,30 44,44 56,26" fill="none" stroke="#ff5c8a" stroke-width="3"/><circle cx="104" cy="40" r="9" fill="none" stroke="#8fd3ff" stroke-width="4"/></svg><span>Sensors and data</span></div>
+<div class="pb"><h3>IoT condition monitoring for CNC machines</h3><p class="q2">Can cheap sensors warn us before a CNC machine or its tool fails?</p><div class="big">3 sensors<small>force, temperature and vibration logged live</small></div><span class="go">Read the project →</span></div></a>
+<a class="pc" href="#gokart" data-cat="eng"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="25" y="55" width="90" height="22" rx="8" fill="#8fd3ff"/><circle cx="40" cy="85" r="13" fill="#ff5c8a"/><circle cx="100" cy="85" r="13" fill="#ff5c8a"/><path d="M60 55 L75 35" stroke="#8fd3ff" stroke-width="5"/></svg><span>Vehicle design</span></div>
+<div class="pb"><h3>Go-kart steering and brakes, SAE GITAM</h3><p class="q2">How do you design a steering system that is light, precise and passes inspection first time?</p><div class="big">5 results<small>at the Indian Karting Race, including a design award</small></div><span class="go">Read the project →</span></div></a>
+<a class="pc" href="#aiaa" data-cat="space"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="60" cy="62" r="26" fill="#ff5c8a"/><ellipse cx="60" cy="62" rx="52" ry="16" fill="none" stroke="#8fd3ff" stroke-width="3"/><circle cx="110" cy="58" r="6" fill="#8fd3ff"/></svg><span>Space systems</span></div>
+<div class="pb"><h3>Mars moons exploration satellite, AIAA</h3><p class="q2">How do you get a small satellite to the moons of Mars with enough power to do science?</p><div class="big">Orbit + power<small>trajectory and power design for the team</small></div><span class="go">Read the project →</span></div></a>
+<a class="pc" href="#raptor" data-cat="space eng"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M70 12 C86 30 88 60 82 86 L58 86 C52 60 54 30 70 12Z" fill="#8fd3ff"/><circle cx="70" cy="44" r="7" fill="#0a2540"/><path d="M58 86 L46 102 L58 96Z M82 86 L94 102 L82 96Z" fill="#8fd3ff"/><path d="M62 92 L70 112 L78 92Z" fill="#ff5c8a"/></svg><span>Rocketry</span></div>
+<div class="pb"><h3>Sounding rocket payload and recovery, Team Raptor</h3><p class="q2">How do you carry experiments safely through launch and bring the rocket back in one piece?</p><div class="big">2 launches<small>successful student-built sounding rockets</small></div><span class="go">Read the project →</span></div></a>
+<a class="pc" href="#apex" data-cat="space"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="30" y="42" width="70" height="22" rx="4" fill="#8fd3ff" transform="rotate(-25 65 53)"/><path d="M62 70 L48 104 M70 70 L84 104" stroke="#8fd3ff" stroke-width="4"/><circle cx="112" cy="26" r="4" fill="#ff5c8a"/><circle cx="96" cy="16" r="2.5" fill="#fff"/><circle cx="124" cy="44" r="2.5" fill="#fff"/></svg><span>Space concept</span></div>
+<div class="pb"><h3>ApexQuantView: a space telescope concept</h3><p class="q2">Could quantum optics improve what a space telescope can see and send back?</p><div class="big">Concept<small>independent research proposal</small></div><span class="go">Read the project →</span></div></a>
 </div>
 </div></section>
 <article class="view" id="solarsathi" hidden><div class="wrap">
@@ -434,16 +444,6 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <li><b>Pohang geothermal disaster report:</b> analysed the 2017 induced-earthquake failure with COMSOL modelling.</li></ul></div>
 <div class="pn" data-for="coursework"></div>
 </div></article>
-<article class="view" id="earlier" hidden><div class="wrap">
-<a class="back" href="#projects">← All projects</a>
-<span class="tag">Undergraduate projects</span><span class="tag">2021 – 2025 · GITAM</span><span class="tag">Vehicle design · space concepts</span>
-<h2>Earlier projects, GITAM</h2>
-<div class="glance"><div><small>Role</small>Team member and solo</div><div><small>When</small>2021 – 2025</div><div><small>Tools</small>Vehicle design, concept design</div><div><small>Key result</small>2nd runner-up, Indian Karting Race</div></div>
-<p class="muted">2021 – 2025</p>
-<div class="body1"><ul><li><b>Go-kart steering and brakes (SAE GITAM, 2024–2025):</b> designed Ackermann steering geometry and checked chassis loads; the team placed second runner-up in the Indian Karting Race.</li>
-<li><b>ApexQuantView:</b> independent space telescope concept project.</li></ul></div>
-<div class="pn" data-for="earlier"></div>
-</div></article>
 
 
 <style>
@@ -452,18 +452,123 @@ td.n,th.n{text-align:right;white-space:nowrap}
 .job .org{color:var(--soft);font-size:15px;margin:3px 0 6px}
 @media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:4px}}
 </style>
+<article class="view" id="alice" hidden><div class="wrap">
+<a class="back" href="#projects">← All projects</a>
+<span class="tag">Applied AI</span><span class="tag">December 2026 · in progress</span>
+<h2>Alice: a fully local engineering AI assistant</h2>
+<div class="glance"><div><small>Role</small>Solo project</div><div><small>When</small>December 2026 · in progress</div><div><small>Tools</small>Python, open-weight language models</div><div><small>Key result</small>Two-model offline design</div></div>
+<p class="q">Can a private assistant run entirely on a laptop and still handle real engineering work?</p>
+<p class="lead">Alice is a personal AI assistant for my engineering work that runs completely on my own laptop, offline unless it truly needs the internet. It is built for research, design, code, technical and economic calculations, and engineering modelling.</p>
+<div class="cs"><div>
+<h4>Why I am building it</h4>
+<ul><li>Engineering work involves files and data I would rather keep private and on my own machine.</li>
+<li>General chat assistants are not set up around engineering calculations and models, and I wanted to shape one around how I work.</li></ul>
+<h4>Design decisions so far</h4>
+<ul><li><b>Two models, one assistant:</b> a small, fast model handles conversation and everyday tasks, and hands hard engineering problems to a larger model. This keeps replies quick without giving up depth.</li>
+<li><b>Runs on a laptop:</b> an ASUS Vivobook S16 with an AMD Ryzen AI 9 processor and 32 GB of memory, with a small dedicated AI computer as an option if it needs more speed.</li>
+<li><b>Hands-free voice:</b> natural spoken conversation that detects when I have finished talking.</li>
+<li><b>Control of the laptop on command</b>, so it can carry out tasks, not just answer questions.</li></ul>
+</div><div>
+<h4>Interface</h4>
+<p>Its own app in black and blue. While Alice is thinking, a cube on screen scrambles and comes together when the answer is ready: nothing makes sense until everything is in the right place at the right time.</p>
+<h4>Next</h4>
+<ul><li>Run my hydrogen project's life cycle assessment and simulations through Alice on the laptop.</li>
+<li>Measure answer speed and accuracy on a fixed set of engineering questions, comparing the small and large models.</li></ul>
+<p class="note">Status: in progress. This page describes the design; results will be added once it is tested.</p>
+</div></div>
+<div class="pn" data-for="alice"></div>
+</div></article>
+<article class="view" id="cnc" hidden><div class="wrap">
+<a class="back" href="#projects">← All projects</a>
+<span class="tag">Sensors and data</span><span class="tag">B.Tech, GITAM University</span>
+<h2>IoT condition monitoring for CNC machines</h2>
+<div class="glance"><div><small>Role</small>Project, GITAM</div><div><small>When</small>B.Tech, GITAM University</div><div><small>Tools</small>Raspberry Pi, Python, load cell, infrared sensor, accelerometer</div><div><small>Key result</small>Working prototype</div></div>
+<p class="q">Can cheap sensors warn us before a CNC machine or its tool fails?</p>
+<p class="lead">A prototype system to improve CNC machine efficiency and catch failures early, by measuring what happens at the cutting tool while the machine runs.</p>
+<div class="cs"><div>
+<h4>What I built</h4>
+<ul><li><b>Cutting force</b> measured with a load cell.</li>
+<li><b>Machining temperature</b> measured with an infrared sensor.</li>
+<li><b>Tool vibration</b> measured with an accelerometer.</li>
+<li>Data acquisition and analysis on a Raspberry Pi, written in Python.</li></ul>
+</div><div>
+<h4>Why it matters</h4>
+<p>Rising force, heat or vibration is an early sign of a worn tool or a developing fault. Watching these signals lets an operator step in before a tool breaks or a part is scrapped. This is the idea behind predictive maintenance, which I later applied to data-driven work in energy.</p>
+</div></div>
+<div class="pn" data-for="cnc"></div>
+</div></article>
+<article class="view" id="gokart" hidden><div class="wrap">
+<a class="back" href="#projects">← All projects</a>
+<span class="tag">Vehicle design</span><span class="tag">2024 – 2025</span>
+<h2>Go-kart steering and brakes, SAE GITAM</h2>
+<div class="glance"><div><small>Role</small>Steering and brakes team member</div><div><small>When</small>2024 – 2025</div><div><small>Tools</small>Steering geometry, powertrain and shaft analysis</div><div><small>Key result</small>ISIE India award for engineering design</div></div>
+<p class="q">How do you design a steering system that is light, precise and passes inspection first time?</p>
+<p class="lead">Part of the steering and brakes team of the Society of Automotive Engineers (SAE) GITAM automotive club, building a go-kart for the Indian Karting Race.</p>
+<div class="cs"><div>
+<h4>My work</h4>
+<ul><li>Studied different steering mechanisms and helped design the go-kart's steering system, using Ackermann steering geometry.</li>
+<li>Checked chassis loads, studied the powertrain and analysed suitable drive shaft options.</li></ul>
+</div><div>
+<h4>Team results at the Indian Karting Race</h4>
+<ul><li><b>Second runner-up</b> overall.</li>
+<li><b>ISIE India award</b> for outstanding engineering design.</li>
+<li><b>First team to pass technical inspection.</b></li>
+<li><b>Second place</b> in endurance and <b>second place</b> in acceleration.</li></ul>
+</div></div>
+<div class="pn" data-for="gokart"></div>
+</div></article>
+<article class="view" id="aiaa" hidden><div class="wrap">
+<a class="back" href="#projects">← All projects</a>
+<span class="tag">Space systems</span><span class="tag">2021 – 2022</span>
+<h2>Mars moons exploration satellite, AIAA</h2>
+<div class="glance"><div><small>Role</small>Student member, design competition team</div><div><small>When</small>2021 – 2022</div><div><small>Tools</small>Orbital mechanics, power system sizing</div><div><small>Key result</small>Trajectory and power configuration</div></div>
+<p class="q">How do you get a small satellite to the moons of Mars with enough power to do science?</p>
+<p class="lead">As a student member of the American Institute of Aeronautics and Astronautics (AIAA San Francisco section), I worked on a design competition team for a satellite to explore the moons of Mars.</p>
+<ul><li>Performed orbital mechanics calculations to find the best trajectory to the Martian moons.</li>
+<li>Analysed and designed the satellite's power source configuration so it had enough energy for the mission objectives.</li></ul>
+<div class="pn" data-for="aiaa"></div>
+</div></article>
+<article class="view" id="raptor" hidden><div class="wrap">
+<a class="back" href="#projects">← All projects</a>
+<span class="tag">Rocketry</span><span class="tag">2021 – 2022</span>
+<h2>Sounding rocket payload and recovery, Team Raptor</h2>
+<div class="glance"><div><small>Role</small>Co-founder and payload lead</div><div><small>When</small>2021 – 2022</div><div><small>Tools</small>Payload design, manufacturing, parachute sizing</div><div><small>Key result</small>2 successful launches</div></div>
+<p class="q">How do you carry experiments safely through launch and bring the rocket back in one piece?</p>
+<p class="lead">I co-founded Team Raptor, the student rocketry team of the GITAM Aero Astro Club, and led payload design.</p>
+<ul><li>Designed and manufactured a <b>deployable payload bay</b> that held scientific experiments securely through launch and flight.</li>
+<li>Engineered and fabricated the <b>recovery parachute</b>, calculating its size and material from the rocket's dimensions and weight for a safe descent.</li>
+<li>Integrated the payload and contributed to <b>2 successful sounding-rocket launches</b>.</li></ul>
+<div class="pn" data-for="raptor"></div>
+</div></article>
+<article class="view" id="apex" hidden><div class="wrap">
+<a class="back" href="#projects">← All projects</a>
+<span class="tag">Space concept</span><span class="tag">GITAM Aero Astro Club years</span>
+<h2>ApexQuantView: a space telescope concept</h2>
+<div class="glance"><div><small>Role</small>Independent concept</div><div><small>When</small>GITAM Aero Astro Club years</div><div><small>Tools</small>Space telescope concept design, quantum optics</div><div><small>Key result</small>Research proposal drafted</div></div>
+<p class="q">Could quantum optics improve what a space telescope can see and send back?</p>
+<p class="lead">ApexQuantView is my independent concept for a space telescope that explores a quantum optical channel.</p>
+<ul><li>Drafted a research proposal on using quantum optics in space telescopes.</li>
+<li>The concept connects my interest in astronomy (Team Stargazers) with space systems engineering.</li></ul>
+<div class="pn" data-for="apex"></div>
+</div></article>
+
+<section id="achievements" class="home"><div class="wrap">
+<h2>Highlights</h2>
+<div class="ach"><div><b>ISIE India award</b><span>Outstanding engineering design, Indian Karting Race, with SAE GITAM</span></div><div><b>2 rocket launches</b><span>Payload bay and parachute for Team Raptor's sounding rockets</span></div><div><b>An asteroid found</b><span>By a member of Team Stargazers, the team I founded (IASC)</span></div><div><b>3 hackathons</b><span>Two university-level and one all-India hackathon</span></div><div><b>First Class B.Tech</b><span>Capstone project graded O, the highest grade</span></div><div><b>Programme representative</b><span>MSc Sustainable Energy programme, 2025 – 2026</span></div></div>
+</div></section>
 <section id="experience" class="home"><div class="wrap">
 <h2>Experience</h2>
-<div class="job"><div class="d">Oct 2026 – Present</div><div><h3>Associate (part-time)</h3><div class="org">Amazon delivery station, UK</div>
-<ul><li>Sort, pick and stage parcels for last-mile delivery in a high-volume, time-critical operation, alongside my MSc.</li></ul></div></div>
 <div class="job"><div class="d">Jan – Apr 2025</div><div><h3>Project Intern</h3><div class="org">DEBEL, DRDO (Defence Research), Bengaluru</div>
 <ul><li>Led the dynamics modelling for a passive knee-stabilisation device. Hardware tests were slow, so I derived the Lagrangian model by hand, built it in Python and used it to compare design options first.</li>
 <li>Validated the model against Xsens motion-capture gait data and RecurDyn and OpenSim simulations.</li>
-<li>Worked across biomechanics researchers and design engineers; proposed a passive energy-harvesting concept (SolidWorks) and presented findings to the project team.</li></ul></div></div>
+<li>Researched passive energy-harvesting mechanisms to reduce orthopaedic devices' reliance on batteries and maintenance, and studied gait cycles and ways to reduce metabolic cost (SolidWorks, Ansys, RecurDyn, Xsens motion capture).</li>
+<li>Simulated human motion in OpenSim to assess energy-harvesting feasibility, then proposed a functional energy-harvesting design, presented to the project team of biomechanics researchers and design engineers.</li></ul></div></div>
 <div class="job"><div class="d">May – Jun 2024</div><div><h3>Research Intern</h3><div class="org">U R Rao Satellite Centre (ISRO), Bengaluru</div>
-<ul><li>Designed and analysed composite lattice structures for spacecraft against mission requirements, across design, structural analysis and production workflows, flagging manufacturing constraints early.</li></ul></div></div>
+<ul><li>Worked in a team on composite lattice structures for spacecraft across the whole product lifecycle: design, structural analysis and production.</li>
+<li>Used advanced engineering methods and software to optimise the structures' design and performance against mission requirements, flagging manufacturing constraints early.</li></ul></div></div>
 <div class="job"><div class="d">Mar 2024</div><div><h3>Process Simulate Design Intern</h3><div class="org">Centre of Excellence in Maritime &amp; Shipbuilding, India</div>
-<ul><li>Industry 4.0 digital manufacturing: simulated KUKA robot operations (pick-and-place, TIG and spot welding) in a digital factory model before running them on the shop floor.</li></ul></div></div>
+<ul><li>Industry 4.0 digital manufacturing for the maritime and shipbuilding industry: simulated KUKA robot operations in a digital factory model (Siemens Process Simulate) before running them on the shop floor.</li>
+<li>Operated a KUKA industrial robot hands-on for pick-and-place, TIG welding and spot welding, and programmed it in KUKA Robot Language.</li></ul></div></div>
 </div></section>
 
 <style>
@@ -477,16 +582,18 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <p>Coursework: load-flow analysis of distribution networks, power system planning, energy efficiency, techno-economic and financial assessment, life cycle assessment, sustainability assessment, engineering risk analysis, renewable energy design.</p></div>
 <div class="card"><h3>B.Tech Mechanical Engineering (AI &amp; ML specialisation)</h3><p class="when">GITAM University, Visakhapatnam, India · 2021 – 2025 · CGPA 7.00/10, First Class</p>
 <p>Coursework: Machine Learning, Programming with Python (A+), Probability and Statistics, Operations Research, Supply Chain Management, Industrial Engineering and Management. Capstone project: O (highest grade).</p></div>
+<div class="card"><h3>Senior Secondary (CBSE Class 12)</h3><p class="when">Sir C R Reddy Public School, Eluru, India · 2019 – 2021</p></div>
 </div>
 </div></section>
 
 <section id="leadership" class="home"><div class="wrap">
 <h2>Leadership and activities</h2>
 <div class="job"><div class="d">2025 – 2026</div><div><h3>Programme Representative, MSc Sustainable Energy</h3><p>Gathered students' problems and views, presented them to the Staff-Student Liaison Committee and reported the responses back to the class.</p></div></div>
-<div class="job"><div class="d">2022 – 2024</div><div><h3>Vice President, GITAM Aero Astro Club</h3><p>Ran campus outreach and events; took part in the AIAA Design Competition.</p></div></div>
-<div class="job"><div class="d">2021 – 2024</div><div><h3>Co-Founder and Team Lead, Team Stargazers</h3><p>Co-founded GITAM's first astronomy team and grew it into a research group in which a member discovered a new asteroid (International Astronomical Search Collaboration).</p></div></div>
-<div class="job"><div class="d">2021 – 2022</div><div><h3>Co-Founder and Payload Lead, Team Raptor</h3><p>Co-founded a student rocketry team and led payload design for 2 successful sounding-rocket launches.</p></div></div>
-<p class="muted" style="margin-top:16px">Interests: photography, with a long-held wish to do wildlife photography.</p>
+<div class="job"><div class="d">2022 – 2024</div><div><h3>Vice President, GITAM Aero Astro Club</h3><p>Led a technical team working on astronomy and astrophysics projects; coordinated a university-level technical festival; drafted a research proposal on quantum optics in space telescopes; competed in two university hackathons and one all-India hackathon.</p></div></div>
+<div class="job"><div class="d">2021 – 2024</div><div><h3>Co-Founder and Team Lead, Team Stargazers</h3><p>Co-founded GITAM's first astronomy team and grew it into a research group in which a member discovered a new asteroid (International Astronomical Search Collaboration). Organised the campus's first observation event, for a lunar eclipse and blood moon.</p></div></div>
+<div class="job"><div class="d">2021 – 2022</div><div><h3>Student Member, American Institute of Aeronautics and Astronautics (AIAA)</h3><p>Design competition team for a Mars moons exploration satellite: trajectory and power design. <a href="#aiaa">Read more →</a></p></div></div>
+<div class="job"><div class="d">2021 – 2022</div><div><h3>Co-Founder and Payload Lead, Team Raptor</h3><p>Co-founded a student rocketry team; designed and built the deployable payload bay and the recovery parachute for 2 successful sounding-rocket launches. <a href="#raptor">Read more →</a></p></div></div>
+<p class="muted" style="margin-top:16px">Interests: astronomy and photography, with a long-held wish to do wildlife photography.</p>
 </div></section>
 
 <style>
@@ -497,7 +604,7 @@ footer{background:var(--deep);color:#d6e6f7;padding:40px 0}
 footer h3{color:#fff;font-weight:300;font-size:28px;margin-bottom:12px}
 </style>
 <section id="skills" class="home"><div class="wrap">
-<h2>Skills, tools and certifications</h2>
+<h2>Skills and tools</h2>
 <div class="sk">
 <div><b>Statistics and modelling</b>Statistical modelling, regression, Monte Carlo simulation, hypothesis testing (permutation, Fisher exact), model calibration and validation, sensitivity analysis, optimisation (linear programming), time-series analysis</div>
 <div><b>Machine learning and AI</b>Supervised learning (ridge regression, gradient boosting), walk-forward validation, feature importance, LLM application prototyping (Claude API), keeping model outputs tied to verified data</div>
@@ -506,11 +613,25 @@ footer h3{color:#fff;font-weight:300;font-size:28px;margin-bottom:12px}
 <div><b>Energy and power systems</b>Power markets and dispatch, battery storage, load flow and hosting capacity, energy efficiency, life cycle assessment, Indian distribution policy (RDSS, PM-KUSUM, PM Surya Ghar, net metering)</div>
 <div><b>Economic and product analysis</b>Techno-economic analysis, DCF, NPV, levelised cost, cost curves, user research and interviews, MVP scoping, A/B testing, success metrics</div>
 <div><b>Engineering</b>SolidWorks, Siemens NX, Autodesk Fusion 360, Ansys, RecurDyn, OpenSim, Xsens, Siemens Process Simulate (KUKA robots)</div>
-<div><b>Certifications (Coursera)</b>Regression Models (Johns Hopkins), Everyday Excel Specialization (CU Boulder), Effective Problem-Solving and Decision-Making (UC Irvine), Mechanics of Materials I–III (Georgia Tech), Introduction to Thermodynamics (Michigan), plus management and entrepreneurship courses</div>
+<div><b>Space and aerospace</b>Orbital mechanics, General Mission Analysis Tool (GMAT), OpenRocket, composite fabrication, Astrometrica (asteroid search)</div>
+<div><b>Hardware and manufacturing</b>Raspberry Pi and Arduino programming, sensors and data acquisition, C (basics), CNC programming, KUKA Robot Language, plant layout design, product design, prototyping, drafting</div>
 <div><b>Office and languages</b>Advanced Excel, Power Query (basic), PowerPoint, Word · English, Telugu</div>
 </div>
 </div></section>
 
+<style>
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px;margin-top:18px}
+.cert{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}.cert b{display:block;font-size:16px}.cert span{color:var(--soft);font-size:14.5px}
+.ach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:18px}
+.ach div{background:var(--card);padding:18px}
+@media(max-width:860px){.ach{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.ach{grid-template-columns:minmax(0,1fr)}}.ach b{display:block;font-size:22px;font-weight:600;color:var(--pink);line-height:1.2}.ach span{color:var(--soft);font-size:15px}
+</style>
+<section id="certificates" class="home"><div class="wrap">
+<h2>Certificates</h2>
+<p class="muted">Online courses completed on Coursera, alongside my degrees.</p>
+<div class="certs"><div class="cert"><b>Regression Models</b><span>Johns Hopkins University · 2023</span></div><div class="cert"><b>Mathematics for Machine Learning: Multivariate Calculus</b><span>Imperial College London · 2022</span></div><div class="cert"><b>Everyday Excel Specialization (3 courses)</b><span>University of Colorado Boulder · 2022</span></div><div class="cert"><b>Effective Problem-Solving and Decision-Making</b><span>University of California, Irvine · 2022</span></div><div class="cert"><b>Essentials of Management and Strategic Planning</b><span>University of California, Irvine · 2023</span></div><div class="cert"><b>Differential Equations for Engineers</b><span>Hong Kong University of Science and Technology · 2022</span></div><div class="cert"><b>Mechanics of Materials I, II and III</b><span>Georgia Institute of Technology · 2023</span></div><div class="cert"><b>Fundamentals of Waves and Vibrations</b><span>École Polytechnique · 2023</span></div><div class="cert"><b>Introduction to Thermodynamics</b><span>University of Michigan · 2022</span></div></div>
+<p class="muted" style="margin-top:12px">Plus further management and entrepreneurship courses.</p>
+</div></section>
 <footer id="contact"><div class="wrap">
 <h3>Let's talk</h3>
 <div class="contact">
@@ -525,7 +646,7 @@ footer h3{color:#fff;font-weight:300;font-size:28px;margin-bottom:12px}
 </div></footer>
 <script>
 {
-const order=["solarsathi", "forecasting", "grid", "thesis", "market", "ironore", "coursework", "earlier"], titles={"solarsathi": "SolarSathi: helping families decide on rooftop solar", "forecasting": "Forecasting tomorrow's electricity load", "grid": "Distribution grid with rooftop solar and batteries", "thesis": "Nuclear hydrogen for UK industry", "market": "India power market and battery storage", "ironore": "Iron ore seaborne cost curve", "coursework": "Emissions, vertical farming and geothermal studies", "earlier": "Go-kart steering and a space telescope concept"};
+const order=["solarsathi", "forecasting", "alice", "grid", "thesis", "market", "ironore", "coursework", "cnc", "gokart", "aiaa", "raptor", "apex"], titles={"solarsathi": "SolarSathi: helping families decide on rooftop solar", "forecasting": "Forecasting tomorrow's electricity load", "grid": "Distribution grid with rooftop solar and batteries", "thesis": "Nuclear hydrogen for UK industry", "market": "India power market and battery storage", "ironore": "Iron ore seaborne cost curve", "coursework": "Emissions, vertical farming and geothermal studies", "alice": "Alice: a fully local engineering AI assistant", "cnc": "IoT condition monitoring for CNC machines", "gokart": "Go-kart steering and brakes, SAE GITAM", "aiaa": "Mars moons exploration satellite, AIAA", "raptor": "Sounding rocket payload and recovery, Team Raptor", "apex": "ApexQuantView: a space telescope concept"};
 const views=[...document.querySelectorAll('.view')], homes=[...document.querySelectorAll('.home')];
 document.querySelectorAll('.pn').forEach(n=>{const i=order.indexOf(n.dataset.for),p=order[(i+order.length-1)%order.length],x=order[(i+1)%order.length];
  n.innerHTML='<a href="#'+p+'"><small>← Previous</small>'+titles[p]+'</a><a href="#'+x+'"><small>Next →</small>'+titles[x]+'</a>';});
