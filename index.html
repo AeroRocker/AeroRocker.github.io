@@ -169,8 +169,10 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <div class="pb"><h3>SolarSathi: helping families decide on rooftop solar</h3><p class="q2">Why don't subsidised village households adopt solar, and can a model give them an answer they trust?</p><div class="big">₹308 → ₹16<small>monthly bill error after testing on real solar bills</small></div><span class="go">Read the project →</span></div></a>
 <a class="pc" href="#forecasting" data-cat="ml"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><polyline points="10,90 35,70 55,78 80,45 105,52 130,25" fill="none" stroke="#8fd3ff" stroke-width="4"/><polyline points="10,95 35,78 55,72 80,55 105,45 130,32" fill="none" stroke="#ff5c8a" stroke-width="3" stroke-dasharray="6 5"/></svg><span>Machine learning</span></div>
 <div class="pb"><h3>Forecasting tomorrow's electricity load</h3><p class="q2">Can a model forecast tomorrow's campus load well enough to schedule a battery?</p><div class="big">−9%<small>forecast error versus the best operator rule</small></div><span class="go">Read the project →</span></div></a>
+<a class="pc" href="#vizag" data-cat="energy econ"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M10 92 Q40 82 70 92 T130 92" fill="none" stroke="#8fd3ff" stroke-width="4"/><circle cx="34" cy="34" r="12" fill="#ff5c8a"/><rect x="62" y="40" width="26" height="34" rx="4" fill="#8fd3ff"/><path d="M100 74 L100 30 M100 30 L90 22 M100 30 L112 24 M100 30 L102 42" stroke="#8fd3ff" stroke-width="3"/><circle cx="75" cy="30" r="5" fill="none" stroke="#fff" stroke-width="2"/></svg><span>Energy systems design</span></div>
+<div class="pb"><h3>Off-grid seawater hydrogen plant, Vizag</h3><p class="q2">Can a 1 tonne-a-day hydrogen plant run on sun, wind and seawater alone, and at what cost?</p><div class="big">5 of 5<small>weather years fully off-grid; $8.10/kg with flexible offtake</small></div><span class="go">Read the project →</span></div></a>
 <a class="pc" href="#alice" data-cat="ml"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><g fill="none" stroke-width="4"><rect x="30" y="30" width="26" height="26" stroke="#8fd3ff"/><rect x="62" y="24" width="26" height="26" stroke="#ff5c8a" transform="rotate(12 75 37)"/><rect x="34" y="64" width="26" height="26" stroke="#8fd3ff" transform="rotate(-10 47 77)"/><rect x="68" y="62" width="26" height="26" stroke="#8fd3ff"/></g><circle cx="112" cy="36" r="6" fill="#ff5c8a"/></svg><span>Applied AI</span></div>
-<div class="pb"><h3>Alice: a fully local engineering AI assistant</h3><p class="q2">Can a private assistant run entirely on a laptop and still handle real engineering work?</p><div class="big">In progress<small>design and build under way</small></div><span class="go">Read the project →</span></div></a>
+<div class="pb"><h3>Alice: a fully local engineering AI assistant</h3><p class="q2">Can a private assistant run entirely on a laptop and still handle real engineering work?</p><div class="big">15 tok/s<small>26B model running offline on a laptop</small></div><span class="go">Read the project →</span></div></a>
 <a class="pc" href="#grid" data-cat="energy"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M20 100 V30 M70 100 V30 M120 100 V30 M10 40 H130 M10 55 H130" stroke="#8fd3ff" stroke-width="4" fill="none"/><circle cx="120" cy="30" r="8" fill="#ff5c8a"/></svg><span>Power systems simulation</span></div>
 <div class="pb"><h3>Distribution grid with rooftop solar and batteries</h3><p class="q2">Would batteries help or hurt a local grid with lots of rooftop solar?</p><div class="big">6 h<small>of low voltage caused by a fixed charging timer, removed by smarter charging</small></div><span class="go">Read the project →</span></div></a>
 <a class="pc" href="#thesis" data-cat="energy econ"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="50" cy="60" r="24" fill="none" stroke="#8fd3ff" stroke-width="5"/><circle cx="95" cy="60" r="24" fill="none" stroke="#ff5c8a" stroke-width="5"/></svg><span>MSc dissertation</span></div>
@@ -452,37 +454,123 @@ td.n,th.n{text-align:right;white-space:nowrap}
 .job .org{color:var(--soft);font-size:15px;margin:3px 0 6px}
 @media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:4px}}
 </style>
+<article class="view" id="vizag" hidden><div class="wrap">
+<a class="back" href="#projects">← All projects</a>
+<span class="tag">Energy systems design</span><span class="tag">December 2026 · final report due 31 December</span><span class="tag">Python · Google Sheets · NASA POWER · LCA</span>
+<h2>Off-grid seawater hydrogen plant, Visakhapatnam</h2>
+<div class="glance"><div><small>Role</small>Two-person team: I led plant design, system modelling, techno-economics and carbon assessment</div><div><small>When</small>November – December 2026</div><div><small>Tools</small>Python (hourly model, LCA), Google Sheets cost model, NASA POWER data</div><div><small>Key result</small>Off-grid in all 5 weather years; LCOH $8.10–10.24/kg</div></div>
+<p class="q">Can a fully off-grid plant make 1 tonne of green hydrogen a day from Bay of Bengal seawater, powered only by sun and wind, and what would it cost?</p>
+<p class="lead">A design study for an off-grid green hydrogen plant at Vizag, Andhra Pradesh: hourly system modelling and sizing, electrolyser technology selection, process design, cost of hydrogen and carbon footprint against India's Green Hydrogen Standard. My teammate led the electrolyser and seawater treatment work; I led the rest.</p>
+<div class="facts">
+<div>6.9 MW<small>pressurised alkaline electrolyser</small></div>
+<div>20.6 MWp<small>solar, with 0.7 MW wind and a 6 MWh battery</small></div>
+<div>$8.10/kg<small>cost of hydrogen with flexible offtake ($10.24 flat)</small></div>
+<div>0.010<small>kg CO₂e per kg H₂ under the Green Hydrogen Standard (limit 2.0)</small></div>
+</div>
+
+<div class="cs"><div>
+<h4>1. Site and data</h4>
+<ul><li>Hourly NASA POWER weather for 2019–2023 at Vizag and Anantapur: solar, wind (extrapolated from 50 m to 100 m) and temperature.</li>
+<li>Anantapur has better wind (capacity factor 18.5–22.9% against 12.1–15.6%), but no seawater and no nearby buyers, so I chose Vizag.</li></ul>
+<h4>2. The model, built in stages</h4>
+<ul><li><b>v1:</b> hourly dispatch and a grid search over solar, wind, battery and electrolyser sizes.</li>
+<li><b>v2:</b> real part-load curves for each electrolyser type, minimum loads, warm-up penalties, degradation and stack replacement from operating hours.</li>
+<li><b>v2b, a stricter test:</b> every design must stay off-grid in <i>all 5</i> weather years, not only the design year. The earlier design failed for 5 hours in 2020 and 1 hour in 2023, so this changed the answer.</li>
+<li><b>v2c stress tests:</b> realistic compression power, start-stop wear (−25% and −50% stack life), and higher stack-cost shares.</li></ul>
+</div><div>
+<h4>3. Cost model</h4>
+<p>A 25-year cash-flow model in Google Sheets with every assumption sourced, standard industry cost factors applied only to process equipment (to avoid double counting), and a sensitivity table of financing cost against electrolyser cost. It matches the Python model to within 1 cent per kg.</p>
+<div class="bars" aria-label="Cost of hydrogen, US dollars per kg">
+<div class="bar"><span>PEM, flat delivery</span><i style="width:100%"></i><span>$11.84</span></div>
+<div class="bar"><span>Alkaline, flat delivery</span><i style="width:86.5%"></i><span>$10.24</span></div>
+<div class="bar"><span>PEM, flexible offtake</span><i style="width:83.1%"></i><span>$9.84</span></div>
+<div class="bar"><span>Alkaline, flexible offtake</span><i class="best" style="width:68.4%"></i><span>$8.10</span></div>
+</div>
+<p class="muted" style="font-size:14.5px">For comparison, the Vizag market tender is about $3.60/kg (₹328/kg).</p>
+</div></div>
+
+<h4>4. What I found</h4>
+<div class="steps">
+<div class="step"><b>Solar alone fails</b>Multi-day monsoon cloud drains the battery. Adding just 0.5–0.7 MW of wind keeps the plant off-grid.</div>
+<div class="step"><b>Alkaline beats PEM</b>About $1.6/kg cheaper: lower cost and roughly 12-year stack life against 6.7, and still cheaper with half the stack life.</div>
+<div class="step"><b>Flexibility is the biggest lever</b>A buyer taking variable output saves about $2.1/kg by removing most of the 14.8 t hydrogen storage.</div>
+<div class="step"><b>Direct seawater electrolysis isn't ready</b>Raw-seawater cathodes scale about 0.7 mm a day; the best research cell costs $31.6/kg as demonstrated.</div>
+</div>
+
+<div class="cs"><div>
+<h4>5. Carbon footprint: two honest numbers</h4>
+<ul><li><b>India's Green Hydrogen Standard:</b> 0.010 kg CO₂e per kg H₂, a comfortable pass, because its boundary excludes equipment manufacture and counts renewable power as zero.</li>
+<li><b>Full cradle-to-gate life-cycle assessment (ISO 14040/44):</b> 1.7–3.7 kg CO₂e per kg H₂, depending on where the solar modules are made; solar is about 87% of it. Above 2.0 unless low-carbon modules are specified.</li>
+<li>The gap between these two numbers is itself a key discussion point of the report.</li></ul>
+</div><div>
+<h4>6. Why it costs more than the market, and what would close the gap</h4>
+<p>Our cost is 2.2–3.3 times the Vizag tender. The tender plants are about 10,000 t a year and mostly grid or hybrid-connected; ours is 368 t a year, fully off-grid and sized for the worst of 5 years. The gap closes with scale, flexible offtake, grid banking or hybrid supply, and cheaper finance.</p>
+<p class="note">Limits: placeholder costs for some equipment (largest: the compressor), a few literature carbon factors, stack ageing applied as a life average, about 50 km weather resolution, and cyclone design not modelled in detail. The process flowsheet is still to be built.</p>
+</div></div>
+<div class="pn" data-for="vizag"></div>
+</div></article>
 <article class="view" id="alice" hidden><div class="wrap">
 <a class="back" href="#projects">← All projects</a>
-<span class="tag">Applied AI</span><span class="tag">December 2026 · in progress</span>
+<span class="tag">Applied AI</span><span class="tag">December 2026</span><span class="tag">Python · llama.cpp · FastAPI · faster-whisper</span>
 <h2>Alice: a fully local engineering AI assistant</h2>
-<div class="glance"><div><small>Role</small>Solo project</div><div><small>When</small>December 2026 · in progress</div><div><small>Tools</small>Python, open-weight language models</div><div><small>Key result</small>Two-model offline design</div></div>
+<div class="glance"><div><small>Role</small>Solo project: design, build, tuning</div><div><small>When</small>December 2026 · running, still improving</div><div><small>Tools</small>llama.cpp (Vulkan), Gemma 4 models, Python, FastAPI, faster-whisper</div><div><small>Key result</small>26B model at 15 tokens/s on a laptop, fully offline</div></div>
 <p class="q">Can a private assistant run entirely on a laptop and still handle real engineering work?</p>
-<p class="lead">Alice is a personal AI assistant for my engineering work that runs completely on my own laptop, offline unless it truly needs the internet. It is built for research, design, code, technical and economic calculations, and engineering modelling.</p>
+<p class="lead">Alice is a personal AI assistant for my engineering work that runs completely on my laptop and stays offline by default. She chats, speaks, searches my project files and runs Python, and she hands hard problems to a larger model. She is installed and running.</p>
+
 <div class="cs"><div>
-<h4>Why I am building it</h4>
-<ul><li>Engineering work involves files and data I would rather keep private and on my own machine.</li>
-<li>General chat assistants are not set up around engineering calculations and models, and I wanted to shape one around how I work.</li></ul>
-<h4>Design decisions so far</h4>
-<ul><li><b>Two models, one assistant:</b> a small, fast model handles conversation and everyday tasks, and hands hard engineering problems to a larger model. This keeps replies quick without giving up depth.</li>
-<li><b>Runs on a laptop:</b> an ASUS Vivobook S16 with an AMD Ryzen AI 9 processor and 32 GB of memory, with a small dedicated AI computer as an option if it needs more speed.</li>
-<li><b>Hands-free voice:</b> natural spoken conversation that detects when I have finished talking.</li>
-<li><b>Control of the laptop on command</b>, so it can carry out tasks, not just answer questions.</li></ul>
+<h4>1. The constraint</h4>
+<p>One laptop: AMD Ryzen AI 9 with a Radeon 890M integrated GPU and 32 GB of memory shared between Windows and graphics. I set 16 GB as graphics memory. Everything had to fit there, with no cloud.</p>
+<h4>2. Two brains, one assistant</h4>
+<ul>
+<li><b>Fast core:</b> a small model (Gemma 4 E2B, 4-bit) handles conversation, so replies start quickly.</li>
+<li><b>Deep core:</b> a 26-billion-parameter mixture-of-experts model (Gemma 4 26B-A4B, 4-bit, about 17 GB) for real engineering work.</li>
+<li>The fast core decides when to call a <i>deep_think</i> tool to hand over a task, and a <i>remember</i> tool to save facts. I can also force every turn to the deep core.</li>
+<li>Both run as llama.cpp servers on the GPU through Vulkan.</li>
+</ul>
 </div><div>
-<h4>Interface</h4>
-<p>Its own app in black and blue. While Alice is thinking, a cube on screen scrambles and comes together when the answer is ready: nothing makes sense until everything is in the right place at the right time.</p>
-<h4>Next</h4>
-<ul><li>Run my hydrogen project's life cycle assessment and simulations through Alice on the laptop.</li>
-<li>Measure answer speed and accuracy on a fixed set of engineering questions, comparing the small and large models.</li></ul>
-<p class="note">Status: in progress. This page describes the design; results will be added once it is tested.</p>
+<h4>3. Tuning: what I measured</h4>
+<p>A mixture-of-experts model can keep some expert layers on the CPU. I wrote a benchmark that tries different GPU/CPU splits and saves the fastest.</p>
+<div class="bars" aria-label="Writing speed, tokens per second">
+<div class="bar"><span>CPU only</span><i style="width:42%"></i><span>6.3</span></div>
+<div class="bar"><span>12 expert layers on CPU</span><i style="width:89%"></i><span>13.4</span></div>
+<div class="bar"><span>8 expert layers on CPU</span><i class="best" style="width:100%"></i><span>15.0</span></div>
+</div>
+<p class="muted" style="font-size:14.5px">Writing speed in tokens per second. Reading speed rose from 23 (CPU only) to 280–380 tokens per second. With 16 or more layers on CPU it ran out of system memory.</p>
+<p>I run it at 13 layers on CPU: slightly slower than the fastest setting, but it leaves graphics memory for the fast core. That's a deliberate trade-off.</p>
 </div></div>
+
+<div class="cs"><div>
+<h4>4. Problems I fixed</h4>
+<ul>
+<li>The fast core loaded first and took the graphics memory, so the deep core failed. <b>Fix:</b> load the deep core first, and start the fast core only once the deep core is healthy.</li>
+<li>The vision component didn't fit in graphics memory. <b>Fix:</b> keep it on the CPU.</li>
+<li>Out-of-memory errors while generating. <b>Fix:</b> smaller processing batches, a smaller context window and compressed attention cache.</li>
+<li>The benchmark's save step broke on PowerShell JSON quoting. <b>Fix:</b> pass results through a temporary file.</li>
+</ul>
+</div><div>
+<h4>5. What she can do</h4>
+<ul>
+<li><b>22 tools:</b> run Python (with plots), read and write files, search my project library (BM25 keyword ranking), control apps, windows, mouse and keyboard, and web search only when I switch the internet on. Engineering tools link to MATLAB and COMSOL.</li>
+<li><b>Voice:</b> hands-free conversation with automatic end-of-speech detection. Speech-to-text uses faster-whisper, primed with my names and technical terms, and learns from transcripts I correct. Replies are spoken sentence by sentence while they stream.</li>
+<li><b>Own app:</b> a local web app with live CPU, memory and graphics bars, a step-by-step activity log, and editable memory and knowledge. A 3×3 cube scrambles while she works and solves itself when she's done.</li>
+</ul>
+</div></div>
+
+<h4>6. Safety by design</h4>
+<div class="steps">
+<div class="step"><b>Approval</b>Risky actions need my approval; she never deletes, sends, buys or changes settings unless asked.</div>
+<div class="step"><b>No overwrites</b>She copies my model files to a new version folder before editing anything.</div>
+<div class="step"><b>Offline by default</b>Internet use is a switch I control.</div>
+<div class="step"><b>No invented data</b>For life cycle assessment she uses open tools and never makes up emission factors.</div>
+</div>
+<p class="note">Why no fine-tuning: retraining a 26B model on a laptop isn't feasible, so Alice improves through prompts, knowledge briefs, tools, memory and corrected transcripts. Still to test on the laptop: the MATLAB and COMSOL runs, life cycle assessment, the wake word and the new voice engine.</p>
 <div class="pn" data-for="alice"></div>
 </div></article>
 <article class="view" id="cnc" hidden><div class="wrap">
 <a class="back" href="#projects">← All projects</a>
-<span class="tag">Sensors and data</span><span class="tag">B.Tech, GITAM University</span>
+<span class="tag">Sensors and data</span><span class="tag">July 2024 – January 2025 · GITAM University</span>
 <h2>IoT condition monitoring for CNC machines</h2>
-<div class="glance"><div><small>Role</small>Project, GITAM</div><div><small>When</small>B.Tech, GITAM University</div><div><small>Tools</small>Raspberry Pi, Python, load cell, infrared sensor, accelerometer</div><div><small>Key result</small>Working prototype</div></div>
+<div class="glance"><div><small>Role</small>Project, GITAM</div><div><small>When</small>July 2024 – January 2025</div><div><small>Tools</small>Raspberry Pi, Python, load cell, infrared sensor, accelerometer</div><div><small>Key result</small>Working prototype</div></div>
 <p class="q">Can cheap sensors warn us before a CNC machine or its tool fails?</p>
 <p class="lead">A prototype system to improve CNC machine efficiency and catch failures early, by measuring what happens at the cutting tool while the machine runs.</p>
 <div class="cs"><div>
@@ -554,7 +642,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 
 <section id="achievements" class="home"><div class="wrap">
 <h2>Highlights</h2>
-<div class="ach"><div><b>ISIE India award</b><span>Outstanding engineering design, Indian Karting Race, with SAE GITAM</span></div><div><b>2 rocket launches</b><span>Payload bay and parachute for Team Raptor's sounding rockets</span></div><div><b>An asteroid found</b><span>By a member of Team Stargazers, the team I founded (IASC)</span></div><div><b>3 hackathons</b><span>Two university-level and one all-India hackathon</span></div><div><b>First Class B.Tech</b><span>Capstone project graded O, the highest grade</span></div><div><b>Programme representative</b><span>MSc Sustainable Energy programme, 2025 – 2026</span></div></div>
+<div class="ach"><div><b>ISIE India award</b><span>Outstanding engineering design, Indian Karting Race, with SAE GITAM</span></div><div><b>2 rocket launches</b><span>Payload bay and parachute for Team Raptor's sounding rockets</span></div><div><b>An asteroid found</b><span>By a member of Team Stargazers, the team I founded (IASC)</span></div><div><b>25 certificates</b><span>Online courses from universities including Imperial, Johns Hopkins and Georgia Tech</span></div><div><b>3 hackathons</b><span>Two university-level and one all-India hackathon</span></div><div><b>First Class B.Tech</b><span>Capstone project graded O, the highest grade</span></div><div><b>Programme representative</b><span>MSc Sustainable Energy programme, 2025 – 2026</span></div></div>
 </div></section>
 <section id="experience" class="home"><div class="wrap">
 <h2>Experience</h2>
@@ -620,7 +708,8 @@ footer h3{color:#fff;font-weight:300;font-size:28px;margin-bottom:12px}
 </div></section>
 
 <style>
-.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px;margin-top:18px}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px;margin-top:12px}
+.cg{margin:26px 0 0;font-size:18px}.cg span{color:var(--soft);font-weight:400}
 .cert{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}.cert b{display:block;font-size:16px}.cert span{color:var(--soft);font-size:14.5px}
 .ach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:18px}
 .ach div{background:var(--card);padding:18px}
@@ -628,9 +717,8 @@ footer h3{color:#fff;font-weight:300;font-size:28px;margin-bottom:12px}
 </style>
 <section id="certificates" class="home"><div class="wrap">
 <h2>Certificates</h2>
-<p class="muted">Online courses completed on Coursera, alongside my degrees.</p>
-<div class="certs"><div class="cert"><b>Regression Models</b><span>Johns Hopkins University · 2023</span></div><div class="cert"><b>Mathematics for Machine Learning: Multivariate Calculus</b><span>Imperial College London · 2022</span></div><div class="cert"><b>Everyday Excel Specialization (3 courses)</b><span>University of Colorado Boulder · 2022</span></div><div class="cert"><b>Effective Problem-Solving and Decision-Making</b><span>University of California, Irvine · 2022</span></div><div class="cert"><b>Essentials of Management and Strategic Planning</b><span>University of California, Irvine · 2023</span></div><div class="cert"><b>Differential Equations for Engineers</b><span>Hong Kong University of Science and Technology · 2022</span></div><div class="cert"><b>Mechanics of Materials I, II and III</b><span>Georgia Institute of Technology · 2023</span></div><div class="cert"><b>Fundamentals of Waves and Vibrations</b><span>École Polytechnique · 2023</span></div><div class="cert"><b>Introduction to Thermodynamics</b><span>University of Michigan · 2022</span></div></div>
-<p class="muted" style="margin-top:12px">Plus further management and entrepreneurship courses.</p>
+<p class="muted">25 online courses completed on Coursera between 2022 and 2024, alongside my degrees, from universities including Imperial College London, Johns Hopkins, Georgia Tech, Michigan, École Polytechnique and HEC Paris.</p>
+<h4 class="cg">Data, programming and mathematics <span>(9)</span></h4><div class="certs"><div class="cert"><b>Regression Models</b><span>Johns Hopkins University · Nov 2023</span></div><div class="cert"><b>Mathematics for Machine Learning: Multivariate Calculus</b><span>Imperial College London · Feb 2022</span></div><div class="cert"><b>Programming for Everybody (Getting Started with Python)</b><span>University of Michigan · Jul 2022</span></div><div class="cert"><b>Everyday Excel: Essential Skills</b><span>University of Colorado Boulder · Feb 2022</span></div><div class="cert"><b>Everyday Excel: Mastering Modern Excel</b><span>University of Colorado Boulder · Feb 2022</span></div><div class="cert"><b>Everyday Excel: Applied Projects</b><span>University of Colorado Boulder · Feb 2022</span></div><div class="cert"><b>Introduction to Computers and Office Productivity Software</b><span>Hong Kong University of Science and Technology · Feb 2022</span></div><div class="cert"><b>Differential Equations for Engineers</b><span>Hong Kong University of Science and Technology · May 2022</span></div><div class="cert"><b>Introduction to Calculus</b><span>The University of Sydney · Jan 2022</span></div></div><h4 class="cg">Engineering and physics <span>(5)</span></h4><div class="certs"><div class="cert"><b>Mechanics of Materials I: Fundamentals of Stress and Strain and Axial Loading</b><span>Georgia Institute of Technology · May 2023</span></div><div class="cert"><b>Mechanics of Materials II: Thin-Walled Pressure Vessels and Torsion</b><span>Georgia Institute of Technology · May 2023</span></div><div class="cert"><b>Mechanics of Materials III: Beam Bending</b><span>Georgia Institute of Technology · May 2023</span></div><div class="cert"><b>Fundamentals of Waves and Vibrations</b><span>École Polytechnique · Feb 2023</span></div><div class="cert"><b>Introduction to Thermodynamics: Transferring Energy from Here to There</b><span>University of Michigan · Dec 2022</span></div></div><h4 class="cg">Management, strategy and entrepreneurship <span>(9)</span></h4><div class="certs"><div class="cert"><b>Entrepreneurship Strategy: From Ideation to Exit</b><span>HEC Paris · Oct 2024</span></div><div class="cert"><b>Principles of Management</b><span>Johns Hopkins University · Nov 2023</span></div><div class="cert"><b>Fundamentals of Management</b><span>University of California, Irvine · Nov 2023</span></div><div class="cert"><b>Essentials of Management and Strategic Planning</b><span>University of California, Irvine · Nov 2023</span></div><div class="cert"><b>Strategic Organization Design</b><span>Ludwig-Maximilians-Universität München (LMU) · Nov 2023</span></div><div class="cert"><b>Entrepreneurship I: Laying the Foundation</b><span>University of Illinois Urbana-Champaign · Oct 2023</span></div><div class="cert"><b>Entrepreneurship II: Preparing for Launch</b><span>University of Illinois Urbana-Champaign · Oct 2023</span></div><div class="cert"><b>Action-Driven Business Plan: From the Classroom to the World</b><span>Technion – Israel Institute of Technology · Oct 2023</span></div><div class="cert"><b>Effective Problem-Solving and Decision-Making</b><span>University of California, Irvine · Jun 2022</span></div></div><h4 class="cg">Communication and people <span>(2)</span></h4><div class="certs"><div class="cert"><b>Writing and Editing: Drafting</b><span>University of Michigan · May 2023</span></div><div class="cert"><b>Emotional and Social Intelligence</b><span>University of California, Davis · Jan 2022</span></div></div>
 </div></section>
 <footer id="contact"><div class="wrap">
 <h3>Let's talk</h3>
@@ -646,7 +734,7 @@ footer h3{color:#fff;font-weight:300;font-size:28px;margin-bottom:12px}
 </div></footer>
 <script>
 {
-const order=["solarsathi", "forecasting", "alice", "grid", "thesis", "market", "ironore", "coursework", "cnc", "gokart", "aiaa", "raptor", "apex"], titles={"solarsathi": "SolarSathi: helping families decide on rooftop solar", "forecasting": "Forecasting tomorrow's electricity load", "grid": "Distribution grid with rooftop solar and batteries", "thesis": "Nuclear hydrogen for UK industry", "market": "India power market and battery storage", "ironore": "Iron ore seaborne cost curve", "coursework": "Emissions, vertical farming and geothermal studies", "alice": "Alice: a fully local engineering AI assistant", "cnc": "IoT condition monitoring for CNC machines", "gokart": "Go-kart steering and brakes, SAE GITAM", "aiaa": "Mars moons exploration satellite, AIAA", "raptor": "Sounding rocket payload and recovery, Team Raptor", "apex": "ApexQuantView: a space telescope concept"};
+const order=["solarsathi", "forecasting", "vizag", "alice", "grid", "thesis", "market", "ironore", "coursework", "cnc", "gokart", "aiaa", "raptor", "apex"], titles={"solarsathi": "SolarSathi: helping families decide on rooftop solar", "forecasting": "Forecasting tomorrow's electricity load", "grid": "Distribution grid with rooftop solar and batteries", "thesis": "Nuclear hydrogen for UK industry", "market": "India power market and battery storage", "ironore": "Iron ore seaborne cost curve", "coursework": "Emissions, vertical farming and geothermal studies", "alice": "Alice: a fully local engineering AI assistant", "cnc": "IoT condition monitoring for CNC machines", "gokart": "Go-kart steering and brakes, SAE GITAM", "aiaa": "Mars moons exploration satellite, AIAA", "raptor": "Sounding rocket payload and recovery, Team Raptor", "apex": "ApexQuantView: a space telescope concept", "vizag": "Off-grid seawater hydrogen plant, Vizag"};
 const views=[...document.querySelectorAll('.view')], homes=[...document.querySelectorAll('.home')];
 document.querySelectorAll('.pn').forEach(n=>{const i=order.indexOf(n.dataset.for),p=order[(i+order.length-1)%order.length],x=order[(i+1)%order.length];
  n.innerHTML='<a href="#'+p+'"><small>← Previous</small>'+titles[p]+'</a><a href="#'+x+'"><small>Next →</small>'+titles[x]+'</a>';});
