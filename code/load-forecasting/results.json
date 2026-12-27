@@ -1,0 +1,43 @@
+{
+  "cleaning": {
+    "raw_readings": 8814,
+    "frozen_removed": 1063,
+    "days_total": 31,
+    "days_usable": 22
+  },
+  "results": {
+    "Same time yesterday": {
+      "MAE_kW": 350.6300520833333,
+      "MAPE_pct": 5.969177155815332,
+      "peak_err_pct": 7.342903193147245
+    },
+    "Same time last week": {
+      "MAE_kW": 331.342214781746,
+      "MAPE_pct": 5.618345945717454,
+      "peak_err_pct": 5.594559001385726
+    },
+    "Linear (ridge)": {
+      "MAE_kW": 301.14403443390654,
+      "MAPE_pct": 5.18205855499191,
+      "peak_err_pct": 4.03662285382951
+    },
+    "Gradient boosting": {
+      "MAE_kW": 329.31614139233267,
+      "MAPE_pct": 5.582856073485734,
+      "peak_err_pct": 4.619005049317966
+    }
+  },
+  "best": "Linear (ridge)",
+  "gain_vs_best_rule_pct": 9.113894638427189,
+  "importance": {
+    "mean_3d": 188.4615917949484,
+    "dow": 104.60874426680512,
+    "tod_sin": 84.34504419686654,
+    "lag_1d": 47.330876668083754,
+    "tod_cos": 26.69517831247537,
+    "weekend": 0.0,
+    "yday_mean": -1.0035862481647881,
+    "lag_2d": -2.255251538947891,
+    "yday_max": -4.407600466088479
+  }
+}

@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Srirama Murthy Gorthi</title>
 <meta name="claude:search" content="A detailed personal portfolio website for an engineer working in data, modelling and product. It has full case studies of a rooftop solar advice app built from household interviews, a machine learning load forecasting project, grid simulations and a hydrogen thesis, plus experience, education, leadership and skills. It looks like a deep blue poster with a sunlit rooftop solar illustration, charts and timelines, like an online CV or project portfolio.">
+<meta name="description" content="Srirama Murthy Gorthi: engineer building data, machine learning and modelling tools for energy. Case studies with code: SolarSathi, day-ahead load forecasting, grid simulation and a nuclear hydrogen thesis.">
+<meta property="og:title" content="Srirama Murthy Gorthi: data, modelling and AI for energy">
+<meta property="og:description" content="Project case studies with code: a rooftop solar advisor built from household interviews, ML load forecasting, grid simulation and techno-economics.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aerorocker.github.io/">
+<meta property="og:image" content="https://aerorocker.github.io/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2540'/%3E%3Ccircle cx='44' cy='20' r='9' fill='%23ff5c8a'/%3E%3Cpath d='M10 50 L34 34 L44 41 L20 57Z' fill='%238fd3ff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -42,6 +49,11 @@ nav .links{display:flex;gap:18px;font-size:14.5px}nav .links a{text-decoration:n
 .hero .role{font-size:20px;color:var(--sky);margin:14px 0 12px}
 .hero p{color:#d6e6f7;max-width:58ch}
 .contact{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:10px;border:1px solid rgba(143,211,255,.45);color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;transition:background .15s,border-color .15s}
+.btn:hover,.btn:focus-visible{border-color:var(--sky);background:rgba(143,211,255,.12)}
+.btn.pri{background:var(--pink);border-color:var(--pink);color:#fff}.btn.pri:hover{background:#ff7aa0}
+.hero .avail{font-size:14.5px;color:#b7cde3;margin:0 0 30px}
 .contact span,.contact a{background:rgba(143,211,255,.12);border:1px solid rgba(143,211,255,.3);padding:8px 12px;border-radius:8px;font-size:14.5px;text-decoration:none;overflow-wrap:anywhere}
 .contact a:hover{border-color:var(--sky)}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(143,211,255,.25);border-top:1px solid rgba(143,211,255,.25);margin-top:6px}
@@ -55,14 +67,13 @@ nav .links{display:flex;gap:18px;font-size:14.5px}nav .links a{text-decoration:n
 <h1>Srirama Murthy Gorthi</h1>
 <div class="role">Engineer building data, modelling and AI tools for energy</div>
 <p>B.Tech in Mechanical Engineering with an AI and machine learning specialisation, and an MSc in Sustainable Energy from the University of Glasgow. I start from the real problem, build models from messy real data, test them against ground truth before trusting them, and turn them into tools people can use.</p>
-<div class="contact">
-<span>+44 7810600544 (UK, calls)</span>
-<span>+91 7013265199 (WhatsApp)</span>
-<a href="mailto:sriramamurthygorthi@gmail.com">sriramamurthygorthi@gmail.com</a>
-<a href="https://www.linkedin.com/in/sri-rama-murthy-gorthi-5b84b222a">LinkedIn</a>
-<a href="https://github.com/AeroRocker">GitHub</a>
-<span>Glasgow until Jan 2027, then India · available Feb 2027</span>
+<div class="cta">
+<a class="btn pri" href="#projects">View projects</a>
+<a class="btn" href="Srirama_Gorthi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+<a class="btn" href="https://github.com/AeroRocker">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/sri-rama-murthy-gorthi-5b84b222a">LinkedIn</a>
 </div>
+<p class="avail">sriramamurthygorthi@gmail.com · Glasgow until January 2027, then India · available from February 2027</p>
 </div>
 <div class="art" aria-hidden="true">
 <svg viewBox="0 0 560 420">
@@ -112,6 +123,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <style>
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px;margin-top:24px}
 .pc{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);transition:transform .15s,box-shadow .15s}
+.pc[hidden]{display:none}
 .pc:hover,.pc:focus-visible{transform:translateY(-3px);box-shadow:0 10px 28px rgba(10,37,64,.16)}
 .pic{background:var(--deep);height:130px;display:flex;align-items:center;justify-content:space-between;padding:0 18px}
 .pic svg{height:100px;width:auto}.pic span{color:var(--sky);font-size:13.5px;text-align:right;max-width:12ch}
@@ -119,6 +131,14 @@ td.n,th.n{text-align:right;white-space:nowrap}
 .pb h3{font-size:19px}.q2{font-size:15px;color:var(--soft);margin:0}
 .big{font-size:30px;font-weight:300;line-height:1;margin-top:auto;padding-top:8px;color:var(--pink)}.big small{display:block;font-size:13.5px;color:var(--soft);margin-top:5px}
 .go{font-weight:600;font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{font:inherit;font-size:14.5px;min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--pink)}.chip.on{background:var(--deep);border-color:var(--deep);color:#fff}
+:root[data-theme=dark] .chip.on{background:var(--sky);color:#0a2540}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .chip.on{background:var(--sky);color:#0a2540}}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:22px 0 10px}
+.glance div{background:var(--card);padding:14px 16px;font-size:15px}.glance small{display:block;color:var(--soft);font-size:13px;margin-bottom:3px}
+.glance a{color:var(--pink);font-weight:600}
 .back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none;color:var(--pink);margin-bottom:14px}
 .view{padding:36px 0 72px}
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:40px;padding-top:20px}
@@ -126,25 +146,40 @@ td.n,th.n{text-align:right;white-space:nowrap}
 .pn a:hover{border-color:var(--pink)}.pn a:last-child{text-align:right;margin-left:auto}
 @media(max-width:600px){.pn a{max-width:100%;width:100%}.pn a:last-child{text-align:left}}
 </style>
+<style>
+.how{background:var(--tint);padding:44px 0}
+.how .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.how div b{display:block;font-size:19px;margin:4px 0 6px}.how div span{color:var(--pink);font-weight:700;font-size:15px}
+.how p{margin:0;color:var(--soft);font-size:15.5px}
+@media(max-width:760px){.how .wrap{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<section class="how home" aria-label="How I work"><div class="wrap">
+<div><span>How I work</span><b>Start from the real problem</b><p>I talk to the people affected before building anything. SolarSathi began with 6 household interviews, not code.</p></div>
+<div><span>&nbsp;</span><b>Build from real data</b><p>Measured meter data, market prices and satellite solar data, cleaned and checked first: 1,063 faulty readings removed in one project alone.</p></div>
+<div><span>&nbsp;</span><b>Test before trusting</b><p>Every model is checked against ground truth and simple baselines, and I report the limits as clearly as the results.</p></div>
+</div></section>
 <section id="projects" class="home"><div class="wrap">
 <h2>Projects</h2>
 <p class="muted">Pick a project to read the full story: the question, what I did, what I found and its limits.</p>
+<div class="chips" role="group" aria-label="Filter projects">
+<button class="chip on" data-f="all">All</button><button class="chip" data-f="ml">Data and machine learning</button><button class="chip" data-f="energy">Energy systems</button><button class="chip" data-f="econ">Economics and markets</button><button class="chip" data-f="product">Product</button><button class="chip" data-f="eng">Engineering</button>
+</div>
 <div class="pgrid">
-<a class="pc" href="#solarsathi"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="60" cy="40" r="16" fill="#ff5c8a"/><path d="M14 92 L56 66 L76 78 L34 104Z" fill="#8fd3ff"/><path d="M66 98 L108 72 L128 84 L86 110Z" fill="#8fd3ff" opacity=".7"/></svg><span>Product and applied research</span></div>
+<a class="pc" href="#solarsathi" data-cat="ml product"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="60" cy="40" r="16" fill="#ff5c8a"/><path d="M14 92 L56 66 L76 78 L34 104Z" fill="#8fd3ff"/><path d="M66 98 L108 72 L128 84 L86 110Z" fill="#8fd3ff" opacity=".7"/></svg><span>Product and applied research</span></div>
 <div class="pb"><h3>SolarSathi: helping families decide on rooftop solar</h3><p class="q2">Why don't subsidised village households adopt solar, and can a model give them an answer they trust?</p><div class="big">₹308 → ₹16<small>monthly bill error after testing on real solar bills</small></div><span class="go">Read the project →</span></div></a>
-<a class="pc" href="#forecasting"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><polyline points="10,90 35,70 55,78 80,45 105,52 130,25" fill="none" stroke="#8fd3ff" stroke-width="4"/><polyline points="10,95 35,78 55,72 80,55 105,45 130,32" fill="none" stroke="#ff5c8a" stroke-width="3" stroke-dasharray="6 5"/></svg><span>Machine learning</span></div>
+<a class="pc" href="#forecasting" data-cat="ml"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><polyline points="10,90 35,70 55,78 80,45 105,52 130,25" fill="none" stroke="#8fd3ff" stroke-width="4"/><polyline points="10,95 35,78 55,72 80,55 105,45 130,32" fill="none" stroke="#ff5c8a" stroke-width="3" stroke-dasharray="6 5"/></svg><span>Machine learning</span></div>
 <div class="pb"><h3>Forecasting tomorrow's electricity load</h3><p class="q2">Can a model forecast tomorrow's campus load well enough to schedule a battery?</p><div class="big">−9%<small>forecast error versus the best operator rule</small></div><span class="go">Read the project →</span></div></a>
-<a class="pc" href="#grid"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M20 100 V30 M70 100 V30 M120 100 V30 M10 40 H130 M10 55 H130" stroke="#8fd3ff" stroke-width="4" fill="none"/><circle cx="120" cy="30" r="8" fill="#ff5c8a"/></svg><span>Power systems simulation</span></div>
+<a class="pc" href="#grid" data-cat="energy"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M20 100 V30 M70 100 V30 M120 100 V30 M10 40 H130 M10 55 H130" stroke="#8fd3ff" stroke-width="4" fill="none"/><circle cx="120" cy="30" r="8" fill="#ff5c8a"/></svg><span>Power systems simulation</span></div>
 <div class="pb"><h3>Distribution grid with rooftop solar and batteries</h3><p class="q2">Would batteries help or hurt a local grid with lots of rooftop solar?</p><div class="big">6 h<small>of low voltage caused by a fixed charging timer, removed by smarter charging</small></div><span class="go">Read the project →</span></div></a>
-<a class="pc" href="#thesis"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="50" cy="60" r="24" fill="none" stroke="#8fd3ff" stroke-width="5"/><circle cx="95" cy="60" r="24" fill="none" stroke="#ff5c8a" stroke-width="5"/></svg><span>MSc dissertation</span></div>
+<a class="pc" href="#thesis" data-cat="energy econ"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><circle cx="50" cy="60" r="24" fill="none" stroke="#8fd3ff" stroke-width="5"/><circle cx="95" cy="60" r="24" fill="none" stroke="#ff5c8a" stroke-width="5"/></svg><span>MSc dissertation</span></div>
 <div class="pb"><h3>Nuclear hydrogen for UK industry</h3><p class="q2">Can nuclear-powered hydrogen compete, and under which business model?</p><div class="big">61%<small>of the UK subsidy price; NPV about +£510m</small></div><span class="go">Read the project →</span></div></a>
-<a class="pc" href="#market"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="25" y="30" width="80" height="60" rx="8" fill="none" stroke="#8fd3ff" stroke-width="5"/><rect x="105" y="48" width="10" height="24" fill="#8fd3ff"/><rect x="33" y="38" width="40" height="44" fill="#ff5c8a"/></svg><span>Optimisation modelling</span></div>
+<a class="pc" href="#market" data-cat="energy econ"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="25" y="30" width="80" height="60" rx="8" fill="none" stroke="#8fd3ff" stroke-width="5"/><rect x="105" y="48" width="10" height="24" fill="#8fd3ff"/><rect x="33" y="38" width="40" height="44" fill="#ff5c8a"/></svg><span>Optimisation modelling</span></div>
 <div class="pb"><h3>India power market and battery storage</h3><p class="q2">How much battery storage can India's market actually pay for?</p><div class="big">20 of 50 GW<small>of needed batteries that market revenue can fund</small></div><span class="go">Read the project →</span></div></a>
-<a class="pc" href="#ironore"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="10" y="80" width="18" height="20" fill="#8fd3ff"/><rect x="30" y="70" width="22" height="30" fill="#8fd3ff"/><rect x="54" y="60" width="26" height="40" fill="#8fd3ff"/><rect x="82" y="45" width="20" height="55" fill="#ff5c8a"/><rect x="104" y="25" width="24" height="75" fill="#8fd3ff" opacity=".6"/></svg><span>Market analysis</span></div>
+<a class="pc" href="#ironore" data-cat="econ"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="10" y="80" width="18" height="20" fill="#8fd3ff"/><rect x="30" y="70" width="22" height="30" fill="#8fd3ff"/><rect x="54" y="60" width="26" height="40" fill="#8fd3ff"/><rect x="82" y="45" width="20" height="55" fill="#ff5c8a"/><rect x="104" y="25" width="24" height="75" fill="#8fd3ff" opacity=".6"/></svg><span>Market analysis</span></div>
 <div class="pb"><h3>Iron ore seaborne cost curve</h3><p class="q2">Who stays profitable when iron ore prices fall?</p><div class="big">1,000 Mt<small>of supply mapped mine by mine from 4 producers</small></div><span class="go">Read the project →</span></div></a>
-<a class="pc" href="#coursework"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M30 100 C30 50 70 25 120 25 C120 75 85 100 30 100Z" fill="#8fd3ff"/><path d="M30 100 L100 40" stroke="#0a2540" stroke-width="3"/></svg><span>MSc coursework</span></div>
+<a class="pc" href="#coursework" data-cat="econ"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><path d="M30 100 C30 50 70 25 120 25 C120 75 85 100 30 100Z" fill="#8fd3ff"/><path d="M30 100 L100 40" stroke="#0a2540" stroke-width="3"/></svg><span>MSc coursework</span></div>
 <div class="pb"><h3>Emissions, vertical farming and geothermal studies</h3><p class="q2">Three Glasgow projects: an experiment, a business case and a failure analysis.</p><div class="big">−55%<small>daily emissions in a 28-day regression study</small></div><span class="go">Read the project →</span></div></a>
-<a class="pc" href="#earlier"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="25" y="55" width="90" height="22" rx="8" fill="#8fd3ff"/><circle cx="40" cy="85" r="13" fill="#ff5c8a"/><circle cx="100" cy="85" r="13" fill="#ff5c8a"/><path d="M60 55 L75 35" stroke="#8fd3ff" stroke-width="5"/></svg><span>Undergraduate projects</span></div>
+<a class="pc" href="#earlier" data-cat="eng"><div class="pic"><svg viewBox="0 0 140 120" aria-hidden="true"><rect x="25" y="55" width="90" height="22" rx="8" fill="#8fd3ff"/><circle cx="40" cy="85" r="13" fill="#ff5c8a"/><circle cx="100" cy="85" r="13" fill="#ff5c8a"/><path d="M60 55 L75 35" stroke="#8fd3ff" stroke-width="5"/></svg><span>Undergraduate projects</span></div>
 <div class="pb"><h3>Go-kart steering and a space telescope concept</h3><p class="q2">Engineering design work from GITAM.</p><div class="big">2nd<small>runner-up, Indian Karting Race</small></div><span class="go">Read the project →</span></div></a>
 </div>
 </div></section>
@@ -152,6 +187,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <a class="back" href="#projects">← All projects</a>
 <span class="tag">Product and applied research</span><span class="tag">Dec 2026 · in progress</span><span class="tag">Python · Streamlit · PVGIS · Claude API</span>
 <h2>SolarSathi: helping Indian families decide on rooftop solar</h2>
+<div class="glance"><div><small>Role</small>Solo project: research, model, app</div><div><small>When</small>December 2026 · in progress</div><div><small>Tools</small>Python, Streamlit, PVGIS, Claude API</div><div><small>Key result</small>Bill error ₹308 → ₹16 a month</div><div><small>Code</small><a href="https://github.com/AeroRocker/AeroRocker.github.io/tree/main/code/solarsathi">View on GitHub →</a></div></div>
 <p class="q">India subsidises rooftop solar, yet few village households adopt it. Why, and can a model give them an answer they actually trust?</p>
 <p class="lead">A free Telugu and English app that tells an Andhra Pradesh family whether rooftop solar would pay off on their own electricity bill. I spoke to families before writing any code, then built the model, then tested it against real solar households' bills.</p>
 <div class="facts">
@@ -249,6 +285,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <a class="back" href="#projects">← All projects</a>
 <span class="tag">Machine learning</span><span class="tag">Dec 2026 · independent</span><span class="tag">Python · pandas · scikit-learn</span>
 <h2>Forecasting tomorrow's electricity load</h2>
+<div class="glance"><div><small>Role</small>Solo project</div><div><small>When</small>December 2026</div><div><small>Tools</small>Python, pandas, scikit-learn</div><div><small>Key result</small>9% lower error than the best rule</div><div><small>Code</small><a href="https://github.com/AeroRocker/AeroRocker.github.io/tree/main/code/load-forecasting">View on GitHub →</a></div></div>
 <p class="q">Can a machine learning model forecast tomorrow's campus load well enough to schedule a battery, and does it beat the simple rules an operator would use anyway?</p>
 <p class="lead">This came straight out of my grid study, where a battery on a fixed midday timer caused 6 hours of low voltage because campus load peaks in the afternoon. Charging to a forecast needs a forecast made the day before, so every input here is known by midnight.</p>
 
@@ -300,6 +337,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <a class="back" href="#projects">← All projects</a>
 <span class="tag">Power systems simulation</span><span class="tag">Nov 2026 · independent</span><span class="tag">Python · PyPSA · Newton-Raphson load flow</span>
 <h2>Distribution grid with rooftop solar and batteries</h2>
+<div class="glance"><div><small>Role</small>Solo project</div><div><small>When</small>November 2026</div><div><small>Tools</small>Python, PyPSA</div><div><small>Key result</small>~10 MWp hosting; timer rule caused 6 h low voltage</div></div>
 <p class="q">Would batteries help or hurt a local grid with lots of rooftop solar?</p>
 <div class="cs">
 <div>
@@ -327,6 +365,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <a class="back" href="#projects">← All projects</a>
 <span class="tag">MSc dissertation</span><span class="tag">Submitted Nov 2026 · University of Glasgow</span><span class="tag">MATLAB · COMSOL · Elexon and NESO APIs</span>
 <h2>Techno-economic model of nuclear hydrogen for UK industry</h2>
+<div class="glance"><div><small>Role</small>MSc dissertation, sole author</div><div><small>When</small>Submitted November 2026</div><div><small>Tools</small>MATLAB, COMSOL, Elexon and NESO APIs</div><div><small>Key result</small>£5.79/kg, 61% of UK subsidy price</div></div>
 <p class="q">Can nuclear-powered hydrogen compete, and under which business model?</p>
 <div class="facts">
 <div>£5.79/kg<small>levelised cost (about USD 7.4), 61% of the UK HAR1 strike price of £9.50/kg</small></div>
@@ -365,6 +404,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <a class="back" href="#projects">← All projects</a>
 <span class="tag">Optimisation modelling</span><span class="tag">Oct 2026 · independent</span><span class="tag">Python · Pyomo · HiGHS</span>
 <h2>India power market and battery storage model</h2>
+<div class="glance"><div><small>Role</small>Solo project</div><div><small>When</small>October 2026</div><div><small>Tools</small>Python, Pyomo, HiGHS</div><div><small>Key result</small>Markets fund ~20 of 50 GW of batteries</div></div>
 <p class="muted">October 2026 · independent · Python, Pyomo, HiGHS</p>
 <div class="body1"><p class="q">How much battery storage can India's market actually pay for?</p>
 <ul><li>Least-cost hourly dispatch (linear programming) of a stylised Indian grid in 2030, with a merit order, coal minimum-stable levels and prices from the energy balance.</li>
@@ -376,6 +416,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <a class="back" href="#projects">← All projects</a>
 <span class="tag">Market analysis</span><span class="tag">Nov 2026 · independent</span><span class="tag">Excel · AI-assisted extraction</span>
 <h2>Iron ore seaborne cost curve</h2>
+<div class="glance"><div><small>Role</small>Solo project</div><div><small>When</small>November 2026</div><div><small>Tools</small>Excel, AI-assisted extraction</div><div><small>Key result</small>~1,000 Mt cost curve, 4 producers</div></div>
 <p class="muted">November 2026 · independent · Excel</p>
 <div class="body1"><p class="q">Who stays profitable when iron ore prices fall?</p>
 <ul><li>Built a CFR China cost curve (about 1,000 Mt dry) from mine-level costs and production in the 2025–26 reports of Rio Tinto, BHP, Vale and Fortescue.</li>
@@ -386,6 +427,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <a class="back" href="#projects">← All projects</a>
 <span class="tag">MSc coursework</span><span class="tag">2025 – 2026 · University of Glasgow</span><span class="tag">Regression · COMSOL · financial modelling</span>
 <h2>Coursework, University of Glasgow</h2>
+<div class="glance"><div><small>Role</small>Coursework</div><div><small>When</small>2025 – 2026</div><div><small>Tools</small>Regression, COMSOL, financial modelling</div><div><small>Key result</small>55% emissions cut in 28-day study</div></div>
 <p class="muted">2025 – 2026</p>
 <div class="body1"><ul><li><b>Behavioural emissions study:</b> designed a 28-day self-experiment and used regression to show a 55% cut in daily emissions (2.69 kg CO2 a day).</li>
 <li><b>Vertical farming financial viability:</b> built the cost and revenue case and found the key cost drivers.</li>
@@ -396,6 +438,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <a class="back" href="#projects">← All projects</a>
 <span class="tag">Undergraduate projects</span><span class="tag">2021 – 2025 · GITAM</span><span class="tag">Vehicle design · space concepts</span>
 <h2>Earlier projects, GITAM</h2>
+<div class="glance"><div><small>Role</small>Team member and solo</div><div><small>When</small>2021 – 2025</div><div><small>Tools</small>Vehicle design, concept design</div><div><small>Key result</small>2nd runner-up, Indian Karting Race</div></div>
 <p class="muted">2021 – 2025</p>
 <div class="body1"><ul><li><b>Go-kart steering and brakes (SAE GITAM, 2024–2025):</b> designed Ackermann steering geometry and checked chassis loads; the team placed second runner-up in the Indian Karting Race.</li>
 <li><b>ApexQuantView:</b> independent space telescope concept project.</li></ul></div>
@@ -476,7 +519,9 @@ footer h3{color:#fff;font-weight:300;font-size:28px;margin-bottom:12px}
 <a href="mailto:sriramamurthygorthi@gmail.com">sriramamurthygorthi@gmail.com</a>
 <a href="https://www.linkedin.com/in/sri-rama-murthy-gorthi-5b84b222a">LinkedIn</a>
 <a href="https://github.com/AeroRocker">GitHub</a>
+<a href="Srirama_Gorthi_CV.pdf" target="_blank" rel="noopener">Download CV</a>
 </div>
+<p style="color:#8fa8c2;font-size:14px;margin-top:22px">© 2026 Srirama Murthy Gorthi · Data, modelling and AI for energy</p>
 </div></footer>
 <script>
 {
@@ -489,6 +534,9 @@ function route(){const h=location.hash.slice(1);const v=order.includes(h);
  if(v){window.scrollTo(0,0);document.title=titles[h]+' · Srirama Murthy Gorthi';}
  else{document.title='Srirama Murthy Gorthi';const t=h&&document.getElementById(h);if(t&&h!=='top')t.scrollIntoView();else if(h==='top')window.scrollTo(0,0);}}
 addEventListener('hashchange',route);route();
+const chips=[...document.querySelectorAll('.chip')];
+chips.forEach(c=>c.addEventListener('click',()=>{chips.forEach(x=>x.classList.toggle('on',x===c));const f=c.dataset.f;
+ document.querySelectorAll('.pc').forEach(p=>p.hidden=f!=='all'&&!p.dataset.cat.split(' ').includes(f));}));
 }
 </script>
 </body>
